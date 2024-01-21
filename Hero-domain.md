@@ -1,5 +1,8 @@
 
 Hero API
+
+**Create Hero**
+
+| Method  | **POST** |
 ---------------------
-| Method | **POST** |
----------------------
+|Endpoint | {host}/v1/heroes |
