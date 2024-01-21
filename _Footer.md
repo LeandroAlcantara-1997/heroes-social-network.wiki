@@ -8,3 +8,5 @@ Heroes social network is a project to help users what help users to get informat
 4. Series;
 5. Team; 
 
+![relacional diagram](https://github.com/LeandroAlcantara-1997/heroes-social-network/blob/main/assets/heroes-social-network.jpg)
+
