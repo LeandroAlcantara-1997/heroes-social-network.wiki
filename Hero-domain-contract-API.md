@@ -9,7 +9,7 @@
 
 |       **Payload**      |           |           |         |
 |------------|-----------------------|-----------|---------|
-| Payload Key| Type       | is required?    | Example      |
+| Payload Key| Type       | Is required?    | Example      |
 | heroName   | string     | required        | Daredavil    |
 | civilName  | string     | required        | Matt Murdock |
 | hero       | boolean    | optional        | true         |
@@ -33,7 +33,7 @@
 
 |       **Payload**      |           |           |         |
 |------------|-----------------------|-----------|---------|
-| Payload Key| Type       | is required?    | Example      |
+| Payload Key| Type       | Is required?    | Example      |
 | heroName   | string     | required        | Daredavil    |
 | civilName  | string     | required        | Matt Murdock |
 | hero       | boolean    | optional        | true         |
