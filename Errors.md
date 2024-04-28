@@ -10,3 +10,4 @@
 | error.0006 | Team already exists   | 400             |
 | error.0007 | Hero already exists   | 400             |
 | error.0008 | Game not found        | 404             |
+| error.0009 | Ability not foung     | 404             |
